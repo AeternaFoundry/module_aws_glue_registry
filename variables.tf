@@ -23,7 +23,7 @@ EOT
         (length(v.registry_name) >= 1 && length(v.registry_name) <= 255) && (can(regex("[0-9A-Za-z_$#-]+$", v.registry_name)))
       )
     ])
-    error_message = "all of: must be between 1 and 255 characters"
+    error_message = "all of: must be between 1 and 255 characters; must match [0-9A-Za-z_$#-]+$"
   }
   # Note: 1 additional provider-side validator is enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
